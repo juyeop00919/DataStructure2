@@ -10,6 +10,7 @@
   <Project Path="MenuBinaryTree/MenuBinaryTree.vcxproj" Id="0e2bb074-9696-40a9-b750-4b99a8f03211" />
   <Project Path="MergeSort/MergeSort.vcxproj" Id="3ed2c2fd-294a-40d6-87cb-ea1c87ca156a" />
   <Project Path="MSTree/MSTree.vcxproj" Id="1fa08e36-0121-4549-af8e-f68ec000903d" />
+  <Project Path="QuickAVLComp/QuickAVLComp.vcxproj" Id="5a15ca80-dc79-4622-a50a-2e6014842225" />
   <Project Path="QuickSort/QuickSort.vcxproj" Id="23c708af-7e90-48c8-a421-b221e133ec9f" />
   <Project Path="SearchTree/SearchTree.vcxproj" Id="0401fc18-477f-4701-83f5-7ff7a75fbb97" />
   <Project Path="SortComp/SortComp.vcxproj" Id="e95afe7a-757f-48b1-9cd0-79635ba412c1" />
