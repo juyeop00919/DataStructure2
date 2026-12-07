@@ -6,6 +6,7 @@
   <Project Path="AdjacencyMatrixList/AdjacencyMatrixList.vcxproj" Id="c7e1ec54-d209-49c2-8b06-c9a662e47cc5" />
   <Project Path="AVLTree/AVLTree.vcxproj" Id="c3fa9eb3-dc35-4bd9-8139-d3f9d8540e8b" />
   <Project Path="BinaryTree/BinaryTree.vcxproj" Id="f5e2e3ac-e658-4a0b-9d88-8dcea99c833c" />
+  <Project Path="HashComp/HashComp.vcxproj" Id="b29208cc-366a-4f88-88aa-76c6b988e30d" />
   <Project Path="HeapComp/HeapComp.vcxproj" Id="9c4f7aa5-9fa7-412e-85a7-1c4a69230668" />
   <Project Path="IndexComp/IndexComp.vcxproj" Id="cbe4f053-8554-4aca-b722-02f5a828ed2a" />
   <Project Path="MenuBinaryTree/MenuBinaryTree.vcxproj" Id="0e2bb074-9696-40a9-b750-4b99a8f03211" />
